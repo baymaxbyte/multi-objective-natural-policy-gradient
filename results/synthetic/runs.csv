@@ -1,0 +1,1009 @@
+env,method,seed,step,objective,J
+deep-sea-treasure-v0,MONPG (ours),0,0,J1,3.9212679513298463
+deep-sea-treasure-v0,MONPG (ours),0,0,J2,-59.79019976569392
+deep-sea-treasure-v0,MONPG (ours),0,50000,J1,14.623157230405837
+deep-sea-treasure-v0,MONPG (ours),0,50000,J2,-53.00422589516104
+deep-sea-treasure-v0,MONPG (ours),0,100000,J1,31.79283947861854
+deep-sea-treasure-v0,MONPG (ours),0,100000,J2,-46.69769666073393
+deep-sea-treasure-v0,MONPG (ours),0,150000,J1,35.308398728239624
+deep-sea-treasure-v0,MONPG (ours),0,150000,J2,-46.91806273678031
+deep-sea-treasure-v0,MONPG (ours),0,200000,J1,43.35946137560974
+deep-sea-treasure-v0,MONPG (ours),0,200000,J2,-40.8621007511496
+deep-sea-treasure-v0,MONPG (ours),0,250000,J1,44.64821789518777
+deep-sea-treasure-v0,MONPG (ours),0,250000,J2,-38.56388236888858
+deep-sea-treasure-v0,MONPG (ours),0,300000,J1,53.120562654039524
+deep-sea-treasure-v0,MONPG (ours),0,300000,J2,-37.283279055641515
+deep-sea-treasure-v0,MONPG (ours),0,350000,J1,59.51156198516699
+deep-sea-treasure-v0,MONPG (ours),0,350000,J2,-34.56207866593978
+deep-sea-treasure-v0,MONPG (ours),0,400000,J1,65.88834611453105
+deep-sea-treasure-v0,MONPG (ours),0,400000,J2,-30.297651445075466
+deep-sea-treasure-v0,MONPG (ours),0,450000,J1,67.14087135120735
+deep-sea-treasure-v0,MONPG (ours),0,450000,J2,-28.383338375437916
+deep-sea-treasure-v0,MONPG (ours),0,500000,J1,67.88312183112564
+deep-sea-treasure-v0,MONPG (ours),0,500000,J2,-29.376394015697926
+deep-sea-treasure-v0,MONPG (ours),0,550000,J1,74.51495985467199
+deep-sea-treasure-v0,MONPG (ours),0,550000,J2,-29.042487628770743
+deep-sea-treasure-v0,MONPG (ours),0,600000,J1,71.15079882644112
+deep-sea-treasure-v0,MONPG (ours),0,600000,J2,-30.378940859068088
+deep-sea-treasure-v0,MONPG (ours),0,650000,J1,73.29905057301238
+deep-sea-treasure-v0,MONPG (ours),0,650000,J2,-27.52606387774702
+deep-sea-treasure-v0,MONPG (ours),0,700000,J1,72.70029879851609
+deep-sea-treasure-v0,MONPG (ours),0,700000,J2,-27.918918016470446
+deep-sea-treasure-v0,MONPG (ours),0,750000,J1,76.11681556548282
+deep-sea-treasure-v0,MONPG (ours),0,750000,J2,-26.037439471796297
+deep-sea-treasure-v0,MONPG (ours),0,800000,J1,77.94694617790623
+deep-sea-treasure-v0,MONPG (ours),0,800000,J2,-26.09609165488484
+deep-sea-treasure-v0,MONPG (ours),0,850000,J1,75.92153588477024
+deep-sea-treasure-v0,MONPG (ours),0,850000,J2,-26.810379992073784
+deep-sea-treasure-v0,MONPG (ours),0,900000,J1,80.70985527301119
+deep-sea-treasure-v0,MONPG (ours),0,900000,J2,-23.3549537952321
+deep-sea-treasure-v0,MONPG (ours),0,950000,J1,74.96955335491427
+deep-sea-treasure-v0,MONPG (ours),0,950000,J2,-23.142578192088244
+deep-sea-treasure-v0,MONPG (ours),0,1000000,J1,83.10271600509144
+deep-sea-treasure-v0,MONPG (ours),0,1000000,J2,-24.467480394664285
+deep-sea-treasure-v0,MONPG (ours),1,0,J1,2.9913112285501615
+deep-sea-treasure-v0,MONPG (ours),1,0,J2,-62.60631446320872
+deep-sea-treasure-v0,MONPG (ours),1,50000,J1,19.105644004911724
+deep-sea-treasure-v0,MONPG (ours),1,50000,J2,-52.316024906611574
+deep-sea-treasure-v0,MONPG (ours),1,100000,J1,26.559905425262198
+deep-sea-treasure-v0,MONPG (ours),1,100000,J2,-46.486352307677436
+deep-sea-treasure-v0,MONPG (ours),1,150000,J1,38.91010383806209
+deep-sea-treasure-v0,MONPG (ours),1,150000,J2,-42.50802863221462
+deep-sea-treasure-v0,MONPG (ours),1,200000,J1,45.79882034292023
+deep-sea-treasure-v0,MONPG (ours),1,200000,J2,-38.27576382833225
+deep-sea-treasure-v0,MONPG (ours),1,250000,J1,49.969844818063734
+deep-sea-treasure-v0,MONPG (ours),1,250000,J2,-36.643515176945684
+deep-sea-treasure-v0,MONPG (ours),1,300000,J1,56.02647846755437
+deep-sea-treasure-v0,MONPG (ours),1,300000,J2,-32.62165044882814
+deep-sea-treasure-v0,MONPG (ours),1,350000,J1,61.92605985306126
+deep-sea-treasure-v0,MONPG (ours),1,350000,J2,-32.3587784285031
+deep-sea-treasure-v0,MONPG (ours),1,400000,J1,63.00959399739799
+deep-sea-treasure-v0,MONPG (ours),1,400000,J2,-30.613553707429553
+deep-sea-treasure-v0,MONPG (ours),1,450000,J1,68.28495129758937
+deep-sea-treasure-v0,MONPG (ours),1,450000,J2,-29.27925016484107
+deep-sea-treasure-v0,MONPG (ours),1,500000,J1,74.52129718093725
+deep-sea-treasure-v0,MONPG (ours),1,500000,J2,-25.592013624655582
+deep-sea-treasure-v0,MONPG (ours),1,550000,J1,64.45303569925571
+deep-sea-treasure-v0,MONPG (ours),1,550000,J2,-30.46439625991673
+deep-sea-treasure-v0,MONPG (ours),1,600000,J1,73.65661737314633
+deep-sea-treasure-v0,MONPG (ours),1,600000,J2,-26.77826130687028
+deep-sea-treasure-v0,MONPG (ours),1,650000,J1,76.12725556196109
+deep-sea-treasure-v0,MONPG (ours),1,650000,J2,-24.88315050328403
+deep-sea-treasure-v0,MONPG (ours),1,700000,J1,82.90860816319832
+deep-sea-treasure-v0,MONPG (ours),1,700000,J2,-27.037427239044675
+deep-sea-treasure-v0,MONPG (ours),1,750000,J1,76.29730791899604
+deep-sea-treasure-v0,MONPG (ours),1,750000,J2,-20.314867623435404
+deep-sea-treasure-v0,MONPG (ours),1,800000,J1,80.08664675323756
+deep-sea-treasure-v0,MONPG (ours),1,800000,J2,-22.736168863059977
+deep-sea-treasure-v0,MONPG (ours),1,850000,J1,77.19106949814814
+deep-sea-treasure-v0,MONPG (ours),1,850000,J2,-27.081620612141336
+deep-sea-treasure-v0,MONPG (ours),1,900000,J1,79.71571006385396
+deep-sea-treasure-v0,MONPG (ours),1,900000,J2,-23.340796677840718
+deep-sea-treasure-v0,MONPG (ours),1,950000,J1,75.9244364602734
+deep-sea-treasure-v0,MONPG (ours),1,950000,J2,-24.7397166041469
+deep-sea-treasure-v0,MONPG (ours),1,1000000,J1,79.71226751468615
+deep-sea-treasure-v0,MONPG (ours),1,1000000,J2,-25.11084156038617
+deep-sea-treasure-v0,MONPG (ours),2,0,J1,0.7608093698243197
+deep-sea-treasure-v0,MONPG (ours),2,0,J2,-64.88293476527971
+deep-sea-treasure-v0,MONPG (ours),2,50000,J1,21.675201664663224
+deep-sea-treasure-v0,MONPG (ours),2,50000,J2,-51.65151926260553
+deep-sea-treasure-v0,MONPG (ours),2,100000,J1,26.988076339442653
+deep-sea-treasure-v0,MONPG (ours),2,100000,J2,-47.43060748415899
+deep-sea-treasure-v0,MONPG (ours),2,150000,J1,38.37751913814815
+deep-sea-treasure-v0,MONPG (ours),2,150000,J2,-46.02362697827732
+deep-sea-treasure-v0,MONPG (ours),2,200000,J1,48.30146803859237
+deep-sea-treasure-v0,MONPG (ours),2,200000,J2,-42.21121411475
+deep-sea-treasure-v0,MONPG (ours),2,250000,J1,50.796949993844635
+deep-sea-treasure-v0,MONPG (ours),2,250000,J2,-40.45139406258498
+deep-sea-treasure-v0,MONPG (ours),2,300000,J1,58.40017207439036
+deep-sea-treasure-v0,MONPG (ours),2,300000,J2,-36.836092430223715
+deep-sea-treasure-v0,MONPG (ours),2,350000,J1,62.971036521730156
+deep-sea-treasure-v0,MONPG (ours),2,350000,J2,-36.02678592641667
+deep-sea-treasure-v0,MONPG (ours),2,400000,J1,65.2360917869297
+deep-sea-treasure-v0,MONPG (ours),2,400000,J2,-35.10254827074848
+deep-sea-treasure-v0,MONPG (ours),2,450000,J1,70.2622939077008
+deep-sea-treasure-v0,MONPG (ours),2,450000,J2,-31.718407029647395
+deep-sea-treasure-v0,MONPG (ours),2,500000,J1,71.08943208723684
+deep-sea-treasure-v0,MONPG (ours),2,500000,J2,-30.27173348661528
+deep-sea-treasure-v0,MONPG (ours),2,550000,J1,68.99750382724486
+deep-sea-treasure-v0,MONPG (ours),2,550000,J2,-28.706227339800613
+deep-sea-treasure-v0,MONPG (ours),2,600000,J1,79.78171948219206
+deep-sea-treasure-v0,MONPG (ours),2,600000,J2,-32.87799068995364
+deep-sea-treasure-v0,MONPG (ours),2,650000,J1,69.71847334043532
+deep-sea-treasure-v0,MONPG (ours),2,650000,J2,-32.061004197908346
+deep-sea-treasure-v0,MONPG (ours),2,700000,J1,78.49141993082362
+deep-sea-treasure-v0,MONPG (ours),2,700000,J2,-28.343801104985697
+deep-sea-treasure-v0,MONPG (ours),2,750000,J1,80.0701998621205
+deep-sea-treasure-v0,MONPG (ours),2,750000,J2,-26.7878526355169
+deep-sea-treasure-v0,MONPG (ours),2,800000,J1,78.17765212394154
+deep-sea-treasure-v0,MONPG (ours),2,800000,J2,-27.362921037381284
+deep-sea-treasure-v0,MONPG (ours),2,850000,J1,77.61857965890925
+deep-sea-treasure-v0,MONPG (ours),2,850000,J2,-25.94705187605401
+deep-sea-treasure-v0,MONPG (ours),2,900000,J1,75.21515272241565
+deep-sea-treasure-v0,MONPG (ours),2,900000,J2,-28.32544296247979
+deep-sea-treasure-v0,MONPG (ours),2,950000,J1,79.72319280139845
+deep-sea-treasure-v0,MONPG (ours),2,950000,J2,-23.713297764141778
+deep-sea-treasure-v0,MONPG (ours),2,1000000,J1,77.02035081280516
+deep-sea-treasure-v0,MONPG (ours),2,1000000,J2,-29.338690188770396
+deep-sea-treasure-v0,MONPG (ours),3,0,J1,3.2542965401773367
+deep-sea-treasure-v0,MONPG (ours),3,0,J2,-61.13553921225586
+deep-sea-treasure-v0,MONPG (ours),3,50000,J1,16.260876872235038
+deep-sea-treasure-v0,MONPG (ours),3,50000,J2,-55.476561110742665
+deep-sea-treasure-v0,MONPG (ours),3,100000,J1,24.346478509711382
+deep-sea-treasure-v0,MONPG (ours),3,100000,J2,-51.452720956151715
+deep-sea-treasure-v0,MONPG (ours),3,150000,J1,38.28040899280991
+deep-sea-treasure-v0,MONPG (ours),3,150000,J2,-41.02166720251222
+deep-sea-treasure-v0,MONPG (ours),3,200000,J1,50.125200825445084
+deep-sea-treasure-v0,MONPG (ours),3,200000,J2,-45.65376746327547
+deep-sea-treasure-v0,MONPG (ours),3,250000,J1,55.62196907630901
+deep-sea-treasure-v0,MONPG (ours),3,250000,J2,-44.058338356537156
+deep-sea-treasure-v0,MONPG (ours),3,300000,J1,59.04622419740498
+deep-sea-treasure-v0,MONPG (ours),3,300000,J2,-41.68113992028418
+deep-sea-treasure-v0,MONPG (ours),3,350000,J1,68.36181162767996
+deep-sea-treasure-v0,MONPG (ours),3,350000,J2,-39.884338332324084
+deep-sea-treasure-v0,MONPG (ours),3,400000,J1,73.64080633437139
+deep-sea-treasure-v0,MONPG (ours),3,400000,J2,-38.58503786893954
+deep-sea-treasure-v0,MONPG (ours),3,450000,J1,73.9936952526264
+deep-sea-treasure-v0,MONPG (ours),3,450000,J2,-34.09346871424339
+deep-sea-treasure-v0,MONPG (ours),3,500000,J1,78.13800749172515
+deep-sea-treasure-v0,MONPG (ours),3,500000,J2,-37.37657252583959
+deep-sea-treasure-v0,MONPG (ours),3,550000,J1,78.06795207103926
+deep-sea-treasure-v0,MONPG (ours),3,550000,J2,-34.614528101557276
+deep-sea-treasure-v0,MONPG (ours),3,600000,J1,86.15234820917796
+deep-sea-treasure-v0,MONPG (ours),3,600000,J2,-35.685830010953374
+deep-sea-treasure-v0,MONPG (ours),3,650000,J1,81.03331588362005
+deep-sea-treasure-v0,MONPG (ours),3,650000,J2,-32.69248796911399
+deep-sea-treasure-v0,MONPG (ours),3,700000,J1,80.26467809295421
+deep-sea-treasure-v0,MONPG (ours),3,700000,J2,-34.91255729889502
+deep-sea-treasure-v0,MONPG (ours),3,750000,J1,86.52145653589805
+deep-sea-treasure-v0,MONPG (ours),3,750000,J2,-32.86712524551779
+deep-sea-treasure-v0,MONPG (ours),3,800000,J1,84.92600523895823
+deep-sea-treasure-v0,MONPG (ours),3,800000,J2,-32.44093990560798
+deep-sea-treasure-v0,MONPG (ours),3,850000,J1,76.80362592888329
+deep-sea-treasure-v0,MONPG (ours),3,850000,J2,-31.536573210499164
+deep-sea-treasure-v0,MONPG (ours),3,900000,J1,82.93042982478708
+deep-sea-treasure-v0,MONPG (ours),3,900000,J2,-36.75107421895808
+deep-sea-treasure-v0,MONPG (ours),3,950000,J1,87.06546581515724
+deep-sea-treasure-v0,MONPG (ours),3,950000,J2,-31.877365740140633
+deep-sea-treasure-v0,MONPG (ours),3,1000000,J1,85.2512313346575
+deep-sea-treasure-v0,MONPG (ours),3,1000000,J2,-35.32042822174751
+deep-sea-treasure-v0,MONPG (ours),4,0,J1,6.99117197417359
+deep-sea-treasure-v0,MONPG (ours),4,0,J2,-58.68170450033549
+deep-sea-treasure-v0,MONPG (ours),4,50000,J1,10.742210610626056
+deep-sea-treasure-v0,MONPG (ours),4,50000,J2,-53.76099550208567
+deep-sea-treasure-v0,MONPG (ours),4,100000,J1,24.985115277505358
+deep-sea-treasure-v0,MONPG (ours),4,100000,J2,-48.33674093141555
+deep-sea-treasure-v0,MONPG (ours),4,150000,J1,31.191806697085745
+deep-sea-treasure-v0,MONPG (ours),4,150000,J2,-43.96135473734887
+deep-sea-treasure-v0,MONPG (ours),4,200000,J1,44.222793518317445
+deep-sea-treasure-v0,MONPG (ours),4,200000,J2,-37.86389693829484
+deep-sea-treasure-v0,MONPG (ours),4,250000,J1,50.60729628752956
+deep-sea-treasure-v0,MONPG (ours),4,250000,J2,-37.186014294991146
+deep-sea-treasure-v0,MONPG (ours),4,300000,J1,50.20559969567767
+deep-sea-treasure-v0,MONPG (ours),4,300000,J2,-31.402619532947867
+deep-sea-treasure-v0,MONPG (ours),4,350000,J1,53.05425440566521
+deep-sea-treasure-v0,MONPG (ours),4,350000,J2,-31.822187641781685
+deep-sea-treasure-v0,MONPG (ours),4,400000,J1,61.18157222103667
+deep-sea-treasure-v0,MONPG (ours),4,400000,J2,-34.245998603783775
+deep-sea-treasure-v0,MONPG (ours),4,450000,J1,62.96162848699991
+deep-sea-treasure-v0,MONPG (ours),4,450000,J2,-32.56700060352656
+deep-sea-treasure-v0,MONPG (ours),4,500000,J1,68.33009193484371
+deep-sea-treasure-v0,MONPG (ours),4,500000,J2,-30.41006793808515
+deep-sea-treasure-v0,MONPG (ours),4,550000,J1,73.48678459960078
+deep-sea-treasure-v0,MONPG (ours),4,550000,J2,-33.00339278311908
+deep-sea-treasure-v0,MONPG (ours),4,600000,J1,70.54410877632984
+deep-sea-treasure-v0,MONPG (ours),4,600000,J2,-30.435841833257758
+deep-sea-treasure-v0,MONPG (ours),4,650000,J1,74.12075527582104
+deep-sea-treasure-v0,MONPG (ours),4,650000,J2,-32.32091656341829
+deep-sea-treasure-v0,MONPG (ours),4,700000,J1,71.77710929772331
+deep-sea-treasure-v0,MONPG (ours),4,700000,J2,-27.200284505723634
+deep-sea-treasure-v0,MONPG (ours),4,750000,J1,69.18644138757739
+deep-sea-treasure-v0,MONPG (ours),4,750000,J2,-25.270172118801973
+deep-sea-treasure-v0,MONPG (ours),4,800000,J1,74.85579754225208
+deep-sea-treasure-v0,MONPG (ours),4,800000,J2,-24.915749889080978
+deep-sea-treasure-v0,MONPG (ours),4,850000,J1,77.75428451704678
+deep-sea-treasure-v0,MONPG (ours),4,850000,J2,-28.634432796247516
+deep-sea-treasure-v0,MONPG (ours),4,900000,J1,72.93943520718607
+deep-sea-treasure-v0,MONPG (ours),4,900000,J2,-26.872825353769613
+deep-sea-treasure-v0,MONPG (ours),4,950000,J1,77.95011864735349
+deep-sea-treasure-v0,MONPG (ours),4,950000,J2,-24.5934686279342
+deep-sea-treasure-v0,MONPG (ours),4,1000000,J1,73.88291282963435
+deep-sea-treasure-v0,MONPG (ours),4,1000000,J2,-27.369993432092116
+deep-sea-treasure-v0,MONPG (ours),5,0,J1,1.2549151337142543
+deep-sea-treasure-v0,MONPG (ours),5,0,J2,-59.159109523868956
+deep-sea-treasure-v0,MONPG (ours),5,50000,J1,18.965678835231174
+deep-sea-treasure-v0,MONPG (ours),5,50000,J2,-54.15636023246149
+deep-sea-treasure-v0,MONPG (ours),5,100000,J1,24.999571586170916
+deep-sea-treasure-v0,MONPG (ours),5,100000,J2,-51.34060616006885
+deep-sea-treasure-v0,MONPG (ours),5,150000,J1,37.99164118597017
+deep-sea-treasure-v0,MONPG (ours),5,150000,J2,-42.73144728275863
+deep-sea-treasure-v0,MONPG (ours),5,200000,J1,44.00424549178581
+deep-sea-treasure-v0,MONPG (ours),5,200000,J2,-45.38102949217398
+deep-sea-treasure-v0,MONPG (ours),5,250000,J1,46.402938609625664
+deep-sea-treasure-v0,MONPG (ours),5,250000,J2,-37.187205908220534
+deep-sea-treasure-v0,MONPG (ours),5,300000,J1,54.87392150590763
+deep-sea-treasure-v0,MONPG (ours),5,300000,J2,-41.78247629675952
+deep-sea-treasure-v0,MONPG (ours),5,350000,J1,58.097637952117296
+deep-sea-treasure-v0,MONPG (ours),5,350000,J2,-38.950673949258196
+deep-sea-treasure-v0,MONPG (ours),5,400000,J1,59.804110262935076
+deep-sea-treasure-v0,MONPG (ours),5,400000,J2,-36.213316353874426
+deep-sea-treasure-v0,MONPG (ours),5,450000,J1,62.289254394903125
+deep-sea-treasure-v0,MONPG (ours),5,450000,J2,-32.99503592518261
+deep-sea-treasure-v0,MONPG (ours),5,500000,J1,66.48098275704662
+deep-sea-treasure-v0,MONPG (ours),5,500000,J2,-34.35097691689022
+deep-sea-treasure-v0,MONPG (ours),5,550000,J1,69.73396756522787
+deep-sea-treasure-v0,MONPG (ours),5,550000,J2,-30.751247436879975
+deep-sea-treasure-v0,MONPG (ours),5,600000,J1,65.07820213850484
+deep-sea-treasure-v0,MONPG (ours),5,600000,J2,-32.30123619223344
+deep-sea-treasure-v0,MONPG (ours),5,650000,J1,68.29494239588051
+deep-sea-treasure-v0,MONPG (ours),5,650000,J2,-31.623868029773256
+deep-sea-treasure-v0,MONPG (ours),5,700000,J1,68.37589517472081
+deep-sea-treasure-v0,MONPG (ours),5,700000,J2,-30.818445330304627
+deep-sea-treasure-v0,MONPG (ours),5,750000,J1,72.95492900194235
+deep-sea-treasure-v0,MONPG (ours),5,750000,J2,-31.12649202609985
+deep-sea-treasure-v0,MONPG (ours),5,800000,J1,70.5997968426443
+deep-sea-treasure-v0,MONPG (ours),5,800000,J2,-31.0301834125123
+deep-sea-treasure-v0,MONPG (ours),5,850000,J1,71.02222483277227
+deep-sea-treasure-v0,MONPG (ours),5,850000,J2,-32.718964357048876
+deep-sea-treasure-v0,MONPG (ours),5,900000,J1,75.42302815221862
+deep-sea-treasure-v0,MONPG (ours),5,900000,J2,-32.03954789547105
+deep-sea-treasure-v0,MONPG (ours),5,950000,J1,78.63000169757471
+deep-sea-treasure-v0,MONPG (ours),5,950000,J2,-28.23399789126199
+deep-sea-treasure-v0,MONPG (ours),5,1000000,J1,69.42895593390966
+deep-sea-treasure-v0,MONPG (ours),5,1000000,J2,-28.997097165796244
+deep-sea-treasure-v0,MONPG (ours),6,0,J1,-5.65987551537104
+deep-sea-treasure-v0,MONPG (ours),6,0,J2,-60.27593012275682
+deep-sea-treasure-v0,MONPG (ours),6,50000,J1,19.943749486027357
+deep-sea-treasure-v0,MONPG (ours),6,50000,J2,-49.98522298454612
+deep-sea-treasure-v0,MONPG (ours),6,100000,J1,31.0651661763021
+deep-sea-treasure-v0,MONPG (ours),6,100000,J2,-43.709945192290284
+deep-sea-treasure-v0,MONPG (ours),6,150000,J1,39.96317945584693
+deep-sea-treasure-v0,MONPG (ours),6,150000,J2,-40.70127638516696
+deep-sea-treasure-v0,MONPG (ours),6,200000,J1,47.808235235279014
+deep-sea-treasure-v0,MONPG (ours),6,200000,J2,-39.93944422752454
+deep-sea-treasure-v0,MONPG (ours),6,250000,J1,51.42830116686199
+deep-sea-treasure-v0,MONPG (ours),6,250000,J2,-33.74774192181642
+deep-sea-treasure-v0,MONPG (ours),6,300000,J1,57.70995940507831
+deep-sea-treasure-v0,MONPG (ours),6,300000,J2,-29.274427447225445
+deep-sea-treasure-v0,MONPG (ours),6,350000,J1,67.81627901976962
+deep-sea-treasure-v0,MONPG (ours),6,350000,J2,-26.0180792354943
+deep-sea-treasure-v0,MONPG (ours),6,400000,J1,67.53583148622543
+deep-sea-treasure-v0,MONPG (ours),6,400000,J2,-25.045486931203364
+deep-sea-treasure-v0,MONPG (ours),6,450000,J1,67.90530486065487
+deep-sea-treasure-v0,MONPG (ours),6,450000,J2,-27.969572748055167
+deep-sea-treasure-v0,MONPG (ours),6,500000,J1,73.33012521871572
+deep-sea-treasure-v0,MONPG (ours),6,500000,J2,-24.56566519012254
+deep-sea-treasure-v0,MONPG (ours),6,550000,J1,70.30609748119745
+deep-sea-treasure-v0,MONPG (ours),6,550000,J2,-27.60060755218191
+deep-sea-treasure-v0,MONPG (ours),6,600000,J1,77.81955184755115
+deep-sea-treasure-v0,MONPG (ours),6,600000,J2,-25.053509564688355
+deep-sea-treasure-v0,MONPG (ours),6,650000,J1,81.73132037974356
+deep-sea-treasure-v0,MONPG (ours),6,650000,J2,-21.876848029470732
+deep-sea-treasure-v0,MONPG (ours),6,700000,J1,80.13467182108565
+deep-sea-treasure-v0,MONPG (ours),6,700000,J2,-21.706078666366995
+deep-sea-treasure-v0,MONPG (ours),6,750000,J1,82.80577077776923
+deep-sea-treasure-v0,MONPG (ours),6,750000,J2,-21.984504654283214
+deep-sea-treasure-v0,MONPG (ours),6,800000,J1,84.11819479962561
+deep-sea-treasure-v0,MONPG (ours),6,800000,J2,-22.366272969579313
+deep-sea-treasure-v0,MONPG (ours),6,850000,J1,80.79377114357479
+deep-sea-treasure-v0,MONPG (ours),6,850000,J2,-22.377462899296987
+deep-sea-treasure-v0,MONPG (ours),6,900000,J1,83.75909814328182
+deep-sea-treasure-v0,MONPG (ours),6,900000,J2,-20.700708948231824
+deep-sea-treasure-v0,MONPG (ours),6,950000,J1,79.78650559325398
+deep-sea-treasure-v0,MONPG (ours),6,950000,J2,-16.568967663077864
+deep-sea-treasure-v0,MONPG (ours),6,1000000,J1,81.61554714693872
+deep-sea-treasure-v0,MONPG (ours),6,1000000,J2,-20.64178571653189
+deep-sea-treasure-v0,MONPG (ours),7,0,J1,1.1775864339133473
+deep-sea-treasure-v0,MONPG (ours),7,0,J2,-61.78118367751455
+deep-sea-treasure-v0,MONPG (ours),7,50000,J1,14.77588086029309
+deep-sea-treasure-v0,MONPG (ours),7,50000,J2,-55.47640933190587
+deep-sea-treasure-v0,MONPG (ours),7,100000,J1,27.897089444621503
+deep-sea-treasure-v0,MONPG (ours),7,100000,J2,-45.48529987497976
+deep-sea-treasure-v0,MONPG (ours),7,150000,J1,35.71829295253482
+deep-sea-treasure-v0,MONPG (ours),7,150000,J2,-45.04498553205283
+deep-sea-treasure-v0,MONPG (ours),7,200000,J1,46.424576588706955
+deep-sea-treasure-v0,MONPG (ours),7,200000,J2,-39.51920818396719
+deep-sea-treasure-v0,MONPG (ours),7,250000,J1,51.6247567565323
+deep-sea-treasure-v0,MONPG (ours),7,250000,J2,-39.17018694206472
+deep-sea-treasure-v0,MONPG (ours),7,300000,J1,56.42253455660419
+deep-sea-treasure-v0,MONPG (ours),7,300000,J2,-33.52489569568154
+deep-sea-treasure-v0,MONPG (ours),7,350000,J1,56.73650037579683
+deep-sea-treasure-v0,MONPG (ours),7,350000,J2,-33.87089787513333
+deep-sea-treasure-v0,MONPG (ours),7,400000,J1,58.552330535726384
+deep-sea-treasure-v0,MONPG (ours),7,400000,J2,-33.930164048225684
+deep-sea-treasure-v0,MONPG (ours),7,450000,J1,61.585588846841645
+deep-sea-treasure-v0,MONPG (ours),7,450000,J2,-30.50755365301341
+deep-sea-treasure-v0,MONPG (ours),7,500000,J1,65.6457631440308
+deep-sea-treasure-v0,MONPG (ours),7,500000,J2,-28.419262018915777
+deep-sea-treasure-v0,MONPG (ours),7,550000,J1,71.83198230153145
+deep-sea-treasure-v0,MONPG (ours),7,550000,J2,-28.455041666723957
+deep-sea-treasure-v0,MONPG (ours),7,600000,J1,65.37819473641493
+deep-sea-treasure-v0,MONPG (ours),7,600000,J2,-28.437582295448635
+deep-sea-treasure-v0,MONPG (ours),7,650000,J1,74.06571320494221
+deep-sea-treasure-v0,MONPG (ours),7,650000,J2,-26.543287353108617
+deep-sea-treasure-v0,MONPG (ours),7,700000,J1,70.67102920933593
+deep-sea-treasure-v0,MONPG (ours),7,700000,J2,-27.242122335959756
+deep-sea-treasure-v0,MONPG (ours),7,750000,J1,73.18572706364938
+deep-sea-treasure-v0,MONPG (ours),7,750000,J2,-27.508606252702613
+deep-sea-treasure-v0,MONPG (ours),7,800000,J1,80.00796399822728
+deep-sea-treasure-v0,MONPG (ours),7,800000,J2,-27.182042456993837
+deep-sea-treasure-v0,MONPG (ours),7,850000,J1,77.30407622472758
+deep-sea-treasure-v0,MONPG (ours),7,850000,J2,-23.53295844773779
+deep-sea-treasure-v0,MONPG (ours),7,900000,J1,76.12273451483559
+deep-sea-treasure-v0,MONPG (ours),7,900000,J2,-25.307986092745892
+deep-sea-treasure-v0,MONPG (ours),7,950000,J1,78.59128276047703
+deep-sea-treasure-v0,MONPG (ours),7,950000,J2,-24.779226358718205
+deep-sea-treasure-v0,MONPG (ours),7,1000000,J1,74.9010431766769
+deep-sea-treasure-v0,MONPG (ours),7,1000000,J2,-24.608945433980143
+deep-sea-treasure-v0,Linear scalarization,0,0,J1,7.8802034500578975
+deep-sea-treasure-v0,Linear scalarization,0,0,J2,-56.05894623578857
+deep-sea-treasure-v0,Linear scalarization,0,50000,J1,28.802736886862014
+deep-sea-treasure-v0,Linear scalarization,0,50000,J2,-61.51061940927882
+deep-sea-treasure-v0,Linear scalarization,0,100000,J1,49.411350951151796
+deep-sea-treasure-v0,Linear scalarization,0,100000,J2,-58.12835667819777
+deep-sea-treasure-v0,Linear scalarization,0,150000,J1,61.564777774756124
+deep-sea-treasure-v0,Linear scalarization,0,150000,J2,-54.544137241587876
+deep-sea-treasure-v0,Linear scalarization,0,200000,J1,80.52636945181023
+deep-sea-treasure-v0,Linear scalarization,0,200000,J2,-59.94674593845432
+deep-sea-treasure-v0,Linear scalarization,0,250000,J1,89.79437365771419
+deep-sea-treasure-v0,Linear scalarization,0,250000,J2,-59.61619356099537
+deep-sea-treasure-v0,Linear scalarization,0,300000,J1,92.70869914837344
+deep-sea-treasure-v0,Linear scalarization,0,300000,J2,-58.24704431873903
+deep-sea-treasure-v0,Linear scalarization,0,350000,J1,97.48673362408402
+deep-sea-treasure-v0,Linear scalarization,0,350000,J2,-56.244392765135125
+deep-sea-treasure-v0,Linear scalarization,0,400000,J1,102.99041459220571
+deep-sea-treasure-v0,Linear scalarization,0,400000,J2,-56.70404397074826
+deep-sea-treasure-v0,Linear scalarization,0,450000,J1,112.79912227253241
+deep-sea-treasure-v0,Linear scalarization,0,450000,J2,-56.53777618401719
+deep-sea-treasure-v0,Linear scalarization,0,500000,J1,112.44954357826511
+deep-sea-treasure-v0,Linear scalarization,0,500000,J2,-58.900197541004154
+deep-sea-treasure-v0,Linear scalarization,0,550000,J1,113.79944034645338
+deep-sea-treasure-v0,Linear scalarization,0,550000,J2,-54.353204007217734
+deep-sea-treasure-v0,Linear scalarization,0,600000,J1,115.23662127345034
+deep-sea-treasure-v0,Linear scalarization,0,600000,J2,-56.85943604406923
+deep-sea-treasure-v0,Linear scalarization,0,650000,J1,119.79031459707043
+deep-sea-treasure-v0,Linear scalarization,0,650000,J2,-52.727774941695316
+deep-sea-treasure-v0,Linear scalarization,0,700000,J1,117.65515825758928
+deep-sea-treasure-v0,Linear scalarization,0,700000,J2,-52.39511148913262
+deep-sea-treasure-v0,Linear scalarization,0,750000,J1,122.53368343806024
+deep-sea-treasure-v0,Linear scalarization,0,750000,J2,-54.9993821121726
+deep-sea-treasure-v0,Linear scalarization,0,800000,J1,119.76523215580198
+deep-sea-treasure-v0,Linear scalarization,0,800000,J2,-53.55305562358537
+deep-sea-treasure-v0,Linear scalarization,0,850000,J1,121.18325668510151
+deep-sea-treasure-v0,Linear scalarization,0,850000,J2,-57.60798784870255
+deep-sea-treasure-v0,Linear scalarization,0,900000,J1,118.76207363668087
+deep-sea-treasure-v0,Linear scalarization,0,900000,J2,-53.099721907527766
+deep-sea-treasure-v0,Linear scalarization,0,950000,J1,114.79304902300497
+deep-sea-treasure-v0,Linear scalarization,0,950000,J2,-55.518817974721124
+deep-sea-treasure-v0,Linear scalarization,0,1000000,J1,117.370296010603
+deep-sea-treasure-v0,Linear scalarization,0,1000000,J2,-54.74405214380497
+deep-sea-treasure-v0,Linear scalarization,1,0,J1,-1.8421988804903102
+deep-sea-treasure-v0,Linear scalarization,1,0,J2,-57.58137272829462
+deep-sea-treasure-v0,Linear scalarization,1,50000,J1,24.04860858073521
+deep-sea-treasure-v0,Linear scalarization,1,50000,J2,-59.49409696077712
+deep-sea-treasure-v0,Linear scalarization,1,100000,J1,50.990059976040534
+deep-sea-treasure-v0,Linear scalarization,1,100000,J2,-59.14540433283092
+deep-sea-treasure-v0,Linear scalarization,1,150000,J1,66.19100944847216
+deep-sea-treasure-v0,Linear scalarization,1,150000,J2,-55.74413894750281
+deep-sea-treasure-v0,Linear scalarization,1,200000,J1,80.56841954819555
+deep-sea-treasure-v0,Linear scalarization,1,200000,J2,-52.2263304891779
+deep-sea-treasure-v0,Linear scalarization,1,250000,J1,89.66876799961726
+deep-sea-treasure-v0,Linear scalarization,1,250000,J2,-56.11370110830661
+deep-sea-treasure-v0,Linear scalarization,1,300000,J1,102.24334744081881
+deep-sea-treasure-v0,Linear scalarization,1,300000,J2,-53.58490662446774
+deep-sea-treasure-v0,Linear scalarization,1,350000,J1,108.97808762797683
+deep-sea-treasure-v0,Linear scalarization,1,350000,J2,-55.90379395193758
+deep-sea-treasure-v0,Linear scalarization,1,400000,J1,111.28158817191328
+deep-sea-treasure-v0,Linear scalarization,1,400000,J2,-57.26386432615032
+deep-sea-treasure-v0,Linear scalarization,1,450000,J1,111.65526909041778
+deep-sea-treasure-v0,Linear scalarization,1,450000,J2,-56.201514801045164
+deep-sea-treasure-v0,Linear scalarization,1,500000,J1,117.06947574249465
+deep-sea-treasure-v0,Linear scalarization,1,500000,J2,-52.53564925560077
+deep-sea-treasure-v0,Linear scalarization,1,550000,J1,117.17731373656801
+deep-sea-treasure-v0,Linear scalarization,1,550000,J2,-54.90124828869875
+deep-sea-treasure-v0,Linear scalarization,1,600000,J1,122.9521319968324
+deep-sea-treasure-v0,Linear scalarization,1,600000,J2,-55.91894963524597
+deep-sea-treasure-v0,Linear scalarization,1,650000,J1,125.50669870392022
+deep-sea-treasure-v0,Linear scalarization,1,650000,J2,-58.23998780428592
+deep-sea-treasure-v0,Linear scalarization,1,700000,J1,121.13165582775866
+deep-sea-treasure-v0,Linear scalarization,1,700000,J2,-54.4786209305426
+deep-sea-treasure-v0,Linear scalarization,1,750000,J1,122.21527642724098
+deep-sea-treasure-v0,Linear scalarization,1,750000,J2,-55.389193586191126
+deep-sea-treasure-v0,Linear scalarization,1,800000,J1,120.44832991042836
+deep-sea-treasure-v0,Linear scalarization,1,800000,J2,-58.276072129722024
+deep-sea-treasure-v0,Linear scalarization,1,850000,J1,121.01546130885752
+deep-sea-treasure-v0,Linear scalarization,1,850000,J2,-53.49499526213991
+deep-sea-treasure-v0,Linear scalarization,1,900000,J1,125.91777836774311
+deep-sea-treasure-v0,Linear scalarization,1,900000,J2,-50.75358090391113
+deep-sea-treasure-v0,Linear scalarization,1,950000,J1,127.25808767151075
+deep-sea-treasure-v0,Linear scalarization,1,950000,J2,-51.1277229149284
+deep-sea-treasure-v0,Linear scalarization,1,1000000,J1,122.28976908672792
+deep-sea-treasure-v0,Linear scalarization,1,1000000,J2,-56.192076286536675
+deep-sea-treasure-v0,Linear scalarization,2,0,J1,6.6262858739427495
+deep-sea-treasure-v0,Linear scalarization,2,0,J2,-59.83462696413413
+deep-sea-treasure-v0,Linear scalarization,2,50000,J1,24.519820462716634
+deep-sea-treasure-v0,Linear scalarization,2,50000,J2,-57.44290239035752
+deep-sea-treasure-v0,Linear scalarization,2,100000,J1,52.81894302172677
+deep-sea-treasure-v0,Linear scalarization,2,100000,J2,-62.46572876831332
+deep-sea-treasure-v0,Linear scalarization,2,150000,J1,69.42594987385402
+deep-sea-treasure-v0,Linear scalarization,2,150000,J2,-60.64068116196855
+deep-sea-treasure-v0,Linear scalarization,2,200000,J1,74.69904466035575
+deep-sea-treasure-v0,Linear scalarization,2,200000,J2,-57.83456177931825
+deep-sea-treasure-v0,Linear scalarization,2,250000,J1,85.34897472119982
+deep-sea-treasure-v0,Linear scalarization,2,250000,J2,-62.15628996917188
+deep-sea-treasure-v0,Linear scalarization,2,300000,J1,93.44083751394984
+deep-sea-treasure-v0,Linear scalarization,2,300000,J2,-60.02653051633303
+deep-sea-treasure-v0,Linear scalarization,2,350000,J1,101.35533642794955
+deep-sea-treasure-v0,Linear scalarization,2,350000,J2,-60.71391906633071
+deep-sea-treasure-v0,Linear scalarization,2,400000,J1,106.8294637158846
+deep-sea-treasure-v0,Linear scalarization,2,400000,J2,-58.43294434297695
+deep-sea-treasure-v0,Linear scalarization,2,450000,J1,109.58814302324024
+deep-sea-treasure-v0,Linear scalarization,2,450000,J2,-59.09996935151045
+deep-sea-treasure-v0,Linear scalarization,2,500000,J1,103.4856376622774
+deep-sea-treasure-v0,Linear scalarization,2,500000,J2,-58.59507138320602
+deep-sea-treasure-v0,Linear scalarization,2,550000,J1,111.14054037583132
+deep-sea-treasure-v0,Linear scalarization,2,550000,J2,-62.27332954784956
+deep-sea-treasure-v0,Linear scalarization,2,600000,J1,115.7756557100611
+deep-sea-treasure-v0,Linear scalarization,2,600000,J2,-62.389733080312354
+deep-sea-treasure-v0,Linear scalarization,2,650000,J1,118.18390474493951
+deep-sea-treasure-v0,Linear scalarization,2,650000,J2,-55.435777233360085
+deep-sea-treasure-v0,Linear scalarization,2,700000,J1,122.84468917444386
+deep-sea-treasure-v0,Linear scalarization,2,700000,J2,-59.690735269394004
+deep-sea-treasure-v0,Linear scalarization,2,750000,J1,114.7778770604268
+deep-sea-treasure-v0,Linear scalarization,2,750000,J2,-58.64055324305798
+deep-sea-treasure-v0,Linear scalarization,2,800000,J1,118.84289407731079
+deep-sea-treasure-v0,Linear scalarization,2,800000,J2,-57.28026623785751
+deep-sea-treasure-v0,Linear scalarization,2,850000,J1,117.69631999594112
+deep-sea-treasure-v0,Linear scalarization,2,850000,J2,-60.409473542668884
+deep-sea-treasure-v0,Linear scalarization,2,900000,J1,118.9090028375513
+deep-sea-treasure-v0,Linear scalarization,2,900000,J2,-56.65003056566391
+deep-sea-treasure-v0,Linear scalarization,2,950000,J1,125.07453917256115
+deep-sea-treasure-v0,Linear scalarization,2,950000,J2,-59.41242149853016
+deep-sea-treasure-v0,Linear scalarization,2,1000000,J1,124.17338496853137
+deep-sea-treasure-v0,Linear scalarization,2,1000000,J2,-60.018517054996806
+deep-sea-treasure-v0,Linear scalarization,3,0,J1,-2.9866897659740683
+deep-sea-treasure-v0,Linear scalarization,3,0,J2,-60.79470075899635
+deep-sea-treasure-v0,Linear scalarization,3,50000,J1,27.46075321939223
+deep-sea-treasure-v0,Linear scalarization,3,50000,J2,-55.77917608983782
+deep-sea-treasure-v0,Linear scalarization,3,100000,J1,52.80973701587463
+deep-sea-treasure-v0,Linear scalarization,3,100000,J2,-56.64933129583358
+deep-sea-treasure-v0,Linear scalarization,3,150000,J1,65.10102244407808
+deep-sea-treasure-v0,Linear scalarization,3,150000,J2,-56.418946219545994
+deep-sea-treasure-v0,Linear scalarization,3,200000,J1,76.77757645825274
+deep-sea-treasure-v0,Linear scalarization,3,200000,J2,-57.00046088157203
+deep-sea-treasure-v0,Linear scalarization,3,250000,J1,80.75132282950369
+deep-sea-treasure-v0,Linear scalarization,3,250000,J2,-52.55504301452352
+deep-sea-treasure-v0,Linear scalarization,3,300000,J1,93.0784012283668
+deep-sea-treasure-v0,Linear scalarization,3,300000,J2,-59.887590928766095
+deep-sea-treasure-v0,Linear scalarization,3,350000,J1,95.7521063886723
+deep-sea-treasure-v0,Linear scalarization,3,350000,J2,-54.44158892032024
+deep-sea-treasure-v0,Linear scalarization,3,400000,J1,99.74302939432678
+deep-sea-treasure-v0,Linear scalarization,3,400000,J2,-57.41228206650345
+deep-sea-treasure-v0,Linear scalarization,3,450000,J1,99.71076267660551
+deep-sea-treasure-v0,Linear scalarization,3,450000,J2,-53.55844159296975
+deep-sea-treasure-v0,Linear scalarization,3,500000,J1,101.41550724931236
+deep-sea-treasure-v0,Linear scalarization,3,500000,J2,-53.26902930448789
+deep-sea-treasure-v0,Linear scalarization,3,550000,J1,103.13621847090079
+deep-sea-treasure-v0,Linear scalarization,3,550000,J2,-57.33206354701557
+deep-sea-treasure-v0,Linear scalarization,3,600000,J1,112.46897980021656
+deep-sea-treasure-v0,Linear scalarization,3,600000,J2,-54.491965837867184
+deep-sea-treasure-v0,Linear scalarization,3,650000,J1,112.48172119831689
+deep-sea-treasure-v0,Linear scalarization,3,650000,J2,-53.751090672574456
+deep-sea-treasure-v0,Linear scalarization,3,700000,J1,115.8375216325124
+deep-sea-treasure-v0,Linear scalarization,3,700000,J2,-54.59676588136528
+deep-sea-treasure-v0,Linear scalarization,3,750000,J1,117.32294959016657
+deep-sea-treasure-v0,Linear scalarization,3,750000,J2,-52.92389098218611
+deep-sea-treasure-v0,Linear scalarization,3,800000,J1,114.4912139189856
+deep-sea-treasure-v0,Linear scalarization,3,800000,J2,-56.929954566881825
+deep-sea-treasure-v0,Linear scalarization,3,850000,J1,114.34793100997942
+deep-sea-treasure-v0,Linear scalarization,3,850000,J2,-57.773843211569016
+deep-sea-treasure-v0,Linear scalarization,3,900000,J1,117.14813330644647
+deep-sea-treasure-v0,Linear scalarization,3,900000,J2,-54.805637850242334
+deep-sea-treasure-v0,Linear scalarization,3,950000,J1,118.84537138821172
+deep-sea-treasure-v0,Linear scalarization,3,950000,J2,-56.625854325336945
+deep-sea-treasure-v0,Linear scalarization,3,1000000,J1,120.40211847152418
+deep-sea-treasure-v0,Linear scalarization,3,1000000,J2,-56.116061453061484
+deep-sea-treasure-v0,Linear scalarization,4,0,J1,2.8720511832921716
+deep-sea-treasure-v0,Linear scalarization,4,0,J2,-59.900830639424576
+deep-sea-treasure-v0,Linear scalarization,4,50000,J1,32.69530493164221
+deep-sea-treasure-v0,Linear scalarization,4,50000,J2,-55.904553008600125
+deep-sea-treasure-v0,Linear scalarization,4,100000,J1,49.25571501444313
+deep-sea-treasure-v0,Linear scalarization,4,100000,J2,-58.26218400600032
+deep-sea-treasure-v0,Linear scalarization,4,150000,J1,66.92297924582194
+deep-sea-treasure-v0,Linear scalarization,4,150000,J2,-59.05582055185626
+deep-sea-treasure-v0,Linear scalarization,4,200000,J1,78.83467688461664
+deep-sea-treasure-v0,Linear scalarization,4,200000,J2,-58.327655914951656
+deep-sea-treasure-v0,Linear scalarization,4,250000,J1,89.42280813113483
+deep-sea-treasure-v0,Linear scalarization,4,250000,J2,-56.55277529563481
+deep-sea-treasure-v0,Linear scalarization,4,300000,J1,97.00533327395298
+deep-sea-treasure-v0,Linear scalarization,4,300000,J2,-56.430490689407335
+deep-sea-treasure-v0,Linear scalarization,4,350000,J1,100.91490277057794
+deep-sea-treasure-v0,Linear scalarization,4,350000,J2,-52.55977531871041
+deep-sea-treasure-v0,Linear scalarization,4,400000,J1,107.02397300353361
+deep-sea-treasure-v0,Linear scalarization,4,400000,J2,-55.129309441474824
+deep-sea-treasure-v0,Linear scalarization,4,450000,J1,109.2273448154186
+deep-sea-treasure-v0,Linear scalarization,4,450000,J2,-54.67099666396201
+deep-sea-treasure-v0,Linear scalarization,4,500000,J1,105.10986365182885
+deep-sea-treasure-v0,Linear scalarization,4,500000,J2,-53.85736743260242
+deep-sea-treasure-v0,Linear scalarization,4,550000,J1,115.93574647356962
+deep-sea-treasure-v0,Linear scalarization,4,550000,J2,-52.597325209218084
+deep-sea-treasure-v0,Linear scalarization,4,600000,J1,119.78002711125468
+deep-sea-treasure-v0,Linear scalarization,4,600000,J2,-58.20291910416558
+deep-sea-treasure-v0,Linear scalarization,4,650000,J1,120.51287644039604
+deep-sea-treasure-v0,Linear scalarization,4,650000,J2,-53.7586863005727
+deep-sea-treasure-v0,Linear scalarization,4,700000,J1,116.802757464326
+deep-sea-treasure-v0,Linear scalarization,4,700000,J2,-53.2406796336878
+deep-sea-treasure-v0,Linear scalarization,4,750000,J1,123.69593615064827
+deep-sea-treasure-v0,Linear scalarization,4,750000,J2,-52.89306078592733
+deep-sea-treasure-v0,Linear scalarization,4,800000,J1,121.58257435686842
+deep-sea-treasure-v0,Linear scalarization,4,800000,J2,-53.09002148900344
+deep-sea-treasure-v0,Linear scalarization,4,850000,J1,118.83629497934834
+deep-sea-treasure-v0,Linear scalarization,4,850000,J2,-52.27201541636428
+deep-sea-treasure-v0,Linear scalarization,4,900000,J1,123.95980839222784
+deep-sea-treasure-v0,Linear scalarization,4,900000,J2,-55.68838055641593
+deep-sea-treasure-v0,Linear scalarization,4,950000,J1,118.30154999935165
+deep-sea-treasure-v0,Linear scalarization,4,950000,J2,-54.46958038526731
+deep-sea-treasure-v0,Linear scalarization,4,1000000,J1,115.49946471918702
+deep-sea-treasure-v0,Linear scalarization,4,1000000,J2,-50.96217470098794
+deep-sea-treasure-v0,Linear scalarization,5,0,J1,-0.02164739579348085
+deep-sea-treasure-v0,Linear scalarization,5,0,J2,-60.314088928288285
+deep-sea-treasure-v0,Linear scalarization,5,50000,J1,31.495725134150046
+deep-sea-treasure-v0,Linear scalarization,5,50000,J2,-60.04917364865699
+deep-sea-treasure-v0,Linear scalarization,5,100000,J1,46.26848110076684
+deep-sea-treasure-v0,Linear scalarization,5,100000,J2,-53.92368420665726
+deep-sea-treasure-v0,Linear scalarization,5,150000,J1,56.78902834650192
+deep-sea-treasure-v0,Linear scalarization,5,150000,J2,-58.39256733829365
+deep-sea-treasure-v0,Linear scalarization,5,200000,J1,78.95614406360036
+deep-sea-treasure-v0,Linear scalarization,5,200000,J2,-57.58322689429466
+deep-sea-treasure-v0,Linear scalarization,5,250000,J1,83.87127255891873
+deep-sea-treasure-v0,Linear scalarization,5,250000,J2,-59.61139229193195
+deep-sea-treasure-v0,Linear scalarization,5,300000,J1,86.31518578559124
+deep-sea-treasure-v0,Linear scalarization,5,300000,J2,-53.473159938971804
+deep-sea-treasure-v0,Linear scalarization,5,350000,J1,104.57641371805421
+deep-sea-treasure-v0,Linear scalarization,5,350000,J2,-54.90974683485237
+deep-sea-treasure-v0,Linear scalarization,5,400000,J1,100.77791565691206
+deep-sea-treasure-v0,Linear scalarization,5,400000,J2,-58.364941911739436
+deep-sea-treasure-v0,Linear scalarization,5,450000,J1,106.14800271637928
+deep-sea-treasure-v0,Linear scalarization,5,450000,J2,-54.606114670364775
+deep-sea-treasure-v0,Linear scalarization,5,500000,J1,102.89162776181875
+deep-sea-treasure-v0,Linear scalarization,5,500000,J2,-54.07610929874154
+deep-sea-treasure-v0,Linear scalarization,5,550000,J1,110.04941323732864
+deep-sea-treasure-v0,Linear scalarization,5,550000,J2,-52.08260860486128
+deep-sea-treasure-v0,Linear scalarization,5,600000,J1,115.15502168119872
+deep-sea-treasure-v0,Linear scalarization,5,600000,J2,-53.37911391337431
+deep-sea-treasure-v0,Linear scalarization,5,650000,J1,113.85552862877618
+deep-sea-treasure-v0,Linear scalarization,5,650000,J2,-55.91056686447671
+deep-sea-treasure-v0,Linear scalarization,5,700000,J1,112.59684825615305
+deep-sea-treasure-v0,Linear scalarization,5,700000,J2,-52.039023607327664
+deep-sea-treasure-v0,Linear scalarization,5,750000,J1,118.44047634288074
+deep-sea-treasure-v0,Linear scalarization,5,750000,J2,-54.616603068009674
+deep-sea-treasure-v0,Linear scalarization,5,800000,J1,116.51753905511117
+deep-sea-treasure-v0,Linear scalarization,5,800000,J2,-54.97143818537246
+deep-sea-treasure-v0,Linear scalarization,5,850000,J1,121.03462172983424
+deep-sea-treasure-v0,Linear scalarization,5,850000,J2,-51.978289054849
+deep-sea-treasure-v0,Linear scalarization,5,900000,J1,123.17747307194799
+deep-sea-treasure-v0,Linear scalarization,5,900000,J2,-58.08600909800639
+deep-sea-treasure-v0,Linear scalarization,5,950000,J1,118.92534830881897
+deep-sea-treasure-v0,Linear scalarization,5,950000,J2,-58.11265158941488
+deep-sea-treasure-v0,Linear scalarization,5,1000000,J1,117.800715670673
+deep-sea-treasure-v0,Linear scalarization,5,1000000,J2,-53.49078210106501
+deep-sea-treasure-v0,Linear scalarization,6,0,J1,5.059979755992314
+deep-sea-treasure-v0,Linear scalarization,6,0,J2,-56.40104548597721
+deep-sea-treasure-v0,Linear scalarization,6,50000,J1,31.832507336259916
+deep-sea-treasure-v0,Linear scalarization,6,50000,J2,-57.079739811882284
+deep-sea-treasure-v0,Linear scalarization,6,100000,J1,49.50578003908347
+deep-sea-treasure-v0,Linear scalarization,6,100000,J2,-63.59706336219089
+deep-sea-treasure-v0,Linear scalarization,6,150000,J1,66.47600460811123
+deep-sea-treasure-v0,Linear scalarization,6,150000,J2,-57.1479266503701
+deep-sea-treasure-v0,Linear scalarization,6,200000,J1,85.68567009608249
+deep-sea-treasure-v0,Linear scalarization,6,200000,J2,-60.65881645539898
+deep-sea-treasure-v0,Linear scalarization,6,250000,J1,85.45524102615653
+deep-sea-treasure-v0,Linear scalarization,6,250000,J2,-57.61538473280735
+deep-sea-treasure-v0,Linear scalarization,6,300000,J1,96.34272183052192
+deep-sea-treasure-v0,Linear scalarization,6,300000,J2,-59.58404790874293
+deep-sea-treasure-v0,Linear scalarization,6,350000,J1,103.63865859741732
+deep-sea-treasure-v0,Linear scalarization,6,350000,J2,-59.794137538676026
+deep-sea-treasure-v0,Linear scalarization,6,400000,J1,112.13908402697098
+deep-sea-treasure-v0,Linear scalarization,6,400000,J2,-61.10941192961992
+deep-sea-treasure-v0,Linear scalarization,6,450000,J1,113.06510419110263
+deep-sea-treasure-v0,Linear scalarization,6,450000,J2,-60.81544518799824
+deep-sea-treasure-v0,Linear scalarization,6,500000,J1,121.13348573925765
+deep-sea-treasure-v0,Linear scalarization,6,500000,J2,-64.50282626640967
+deep-sea-treasure-v0,Linear scalarization,6,550000,J1,118.71130528505927
+deep-sea-treasure-v0,Linear scalarization,6,550000,J2,-60.126565919169835
+deep-sea-treasure-v0,Linear scalarization,6,600000,J1,119.67336626082941
+deep-sea-treasure-v0,Linear scalarization,6,600000,J2,-58.83692707280049
+deep-sea-treasure-v0,Linear scalarization,6,650000,J1,119.48812262270752
+deep-sea-treasure-v0,Linear scalarization,6,650000,J2,-61.00522212281125
+deep-sea-treasure-v0,Linear scalarization,6,700000,J1,120.31915136421443
+deep-sea-treasure-v0,Linear scalarization,6,700000,J2,-61.822324544547946
+deep-sea-treasure-v0,Linear scalarization,6,750000,J1,122.42081250158077
+deep-sea-treasure-v0,Linear scalarization,6,750000,J2,-60.33961510737386
+deep-sea-treasure-v0,Linear scalarization,6,800000,J1,127.42542385378574
+deep-sea-treasure-v0,Linear scalarization,6,800000,J2,-61.78466381828695
+deep-sea-treasure-v0,Linear scalarization,6,850000,J1,124.09015562233158
+deep-sea-treasure-v0,Linear scalarization,6,850000,J2,-59.959868002195655
+deep-sea-treasure-v0,Linear scalarization,6,900000,J1,121.90612219769463
+deep-sea-treasure-v0,Linear scalarization,6,900000,J2,-60.134563192007384
+deep-sea-treasure-v0,Linear scalarization,6,950000,J1,125.41509312713984
+deep-sea-treasure-v0,Linear scalarization,6,950000,J2,-59.51417487030315
+deep-sea-treasure-v0,Linear scalarization,6,1000000,J1,126.06896918605464
+deep-sea-treasure-v0,Linear scalarization,6,1000000,J2,-58.78550373779427
+deep-sea-treasure-v0,Linear scalarization,7,0,J1,2.447709784401756
+deep-sea-treasure-v0,Linear scalarization,7,0,J2,-58.3797007625487
+deep-sea-treasure-v0,Linear scalarization,7,50000,J1,29.455742599668973
+deep-sea-treasure-v0,Linear scalarization,7,50000,J2,-59.01109752886508
+deep-sea-treasure-v0,Linear scalarization,7,100000,J1,42.99398197528856
+deep-sea-treasure-v0,Linear scalarization,7,100000,J2,-56.392092632224596
+deep-sea-treasure-v0,Linear scalarization,7,150000,J1,56.13891495580805
+deep-sea-treasure-v0,Linear scalarization,7,150000,J2,-60.24746237166182
+deep-sea-treasure-v0,Linear scalarization,7,200000,J1,73.05626032058571
+deep-sea-treasure-v0,Linear scalarization,7,200000,J2,-54.66973817955168
+deep-sea-treasure-v0,Linear scalarization,7,250000,J1,86.63168587025274
+deep-sea-treasure-v0,Linear scalarization,7,250000,J2,-57.52454822494021
+deep-sea-treasure-v0,Linear scalarization,7,300000,J1,98.60437065611973
+deep-sea-treasure-v0,Linear scalarization,7,300000,J2,-55.379466732746224
+deep-sea-treasure-v0,Linear scalarization,7,350000,J1,100.00511234409659
+deep-sea-treasure-v0,Linear scalarization,7,350000,J2,-59.87171553008183
+deep-sea-treasure-v0,Linear scalarization,7,400000,J1,104.10840932172923
+deep-sea-treasure-v0,Linear scalarization,7,400000,J2,-61.52527082890553
+deep-sea-treasure-v0,Linear scalarization,7,450000,J1,105.20858564939563
+deep-sea-treasure-v0,Linear scalarization,7,450000,J2,-58.231021553887444
+deep-sea-treasure-v0,Linear scalarization,7,500000,J1,102.41050091465262
+deep-sea-treasure-v0,Linear scalarization,7,500000,J2,-58.4801574582162
+deep-sea-treasure-v0,Linear scalarization,7,550000,J1,106.52156110285115
+deep-sea-treasure-v0,Linear scalarization,7,550000,J2,-58.23032396554239
+deep-sea-treasure-v0,Linear scalarization,7,600000,J1,112.00762014970655
+deep-sea-treasure-v0,Linear scalarization,7,600000,J2,-59.6240275049501
+deep-sea-treasure-v0,Linear scalarization,7,650000,J1,110.08427336166105
+deep-sea-treasure-v0,Linear scalarization,7,650000,J2,-56.73139346009399
+deep-sea-treasure-v0,Linear scalarization,7,700000,J1,112.56151334212804
+deep-sea-treasure-v0,Linear scalarization,7,700000,J2,-56.488417786683875
+deep-sea-treasure-v0,Linear scalarization,7,750000,J1,115.31403811829209
+deep-sea-treasure-v0,Linear scalarization,7,750000,J2,-53.02098383415213
+deep-sea-treasure-v0,Linear scalarization,7,800000,J1,108.37947391666808
+deep-sea-treasure-v0,Linear scalarization,7,800000,J2,-59.32754590349464
+deep-sea-treasure-v0,Linear scalarization,7,850000,J1,116.2845925169416
+deep-sea-treasure-v0,Linear scalarization,7,850000,J2,-61.41334680260464
+deep-sea-treasure-v0,Linear scalarization,7,900000,J1,116.21560240778815
+deep-sea-treasure-v0,Linear scalarization,7,900000,J2,-54.36722784187984
+deep-sea-treasure-v0,Linear scalarization,7,950000,J1,125.74592563775877
+deep-sea-treasure-v0,Linear scalarization,7,950000,J2,-58.89136648002425
+deep-sea-treasure-v0,Linear scalarization,7,1000000,J1,117.14299713681824
+deep-sea-treasure-v0,Linear scalarization,7,1000000,J2,-57.35152536741585
+deep-sea-treasure-v0,Chebyshev,0,0,J1,1.4649699921310455
+deep-sea-treasure-v0,Chebyshev,0,0,J2,-59.88977606466258
+deep-sea-treasure-v0,Chebyshev,0,50000,J1,11.186574746454866
+deep-sea-treasure-v0,Chebyshev,0,50000,J2,-54.56705450674561
+deep-sea-treasure-v0,Chebyshev,0,100000,J1,25.004936287834195
+deep-sea-treasure-v0,Chebyshev,0,100000,J2,-49.87493721687727
+deep-sea-treasure-v0,Chebyshev,0,150000,J1,28.82916393910903
+deep-sea-treasure-v0,Chebyshev,0,150000,J2,-46.40319979654912
+deep-sea-treasure-v0,Chebyshev,0,200000,J1,37.150256013322114
+deep-sea-treasure-v0,Chebyshev,0,200000,J2,-40.089614598696514
+deep-sea-treasure-v0,Chebyshev,0,250000,J1,42.54874384719459
+deep-sea-treasure-v0,Chebyshev,0,250000,J2,-39.77803868797891
+deep-sea-treasure-v0,Chebyshev,0,300000,J1,43.29205421574684
+deep-sea-treasure-v0,Chebyshev,0,300000,J2,-31.884566849209495
+deep-sea-treasure-v0,Chebyshev,0,350000,J1,51.08153241138696
+deep-sea-treasure-v0,Chebyshev,0,350000,J2,-32.1990664224289
+deep-sea-treasure-v0,Chebyshev,0,400000,J1,54.946685021392156
+deep-sea-treasure-v0,Chebyshev,0,400000,J2,-32.492457588662504
+deep-sea-treasure-v0,Chebyshev,0,450000,J1,57.72180513898685
+deep-sea-treasure-v0,Chebyshev,0,450000,J2,-29.354811264540704
+deep-sea-treasure-v0,Chebyshev,0,500000,J1,52.55332352355324
+deep-sea-treasure-v0,Chebyshev,0,500000,J2,-30.898940167911388
+deep-sea-treasure-v0,Chebyshev,0,550000,J1,53.59307026727419
+deep-sea-treasure-v0,Chebyshev,0,550000,J2,-24.475138734606972
+deep-sea-treasure-v0,Chebyshev,0,600000,J1,56.992996151441226
+deep-sea-treasure-v0,Chebyshev,0,600000,J2,-20.6639284378343
+deep-sea-treasure-v0,Chebyshev,0,650000,J1,59.30758199277649
+deep-sea-treasure-v0,Chebyshev,0,650000,J2,-24.144893361109112
+deep-sea-treasure-v0,Chebyshev,0,700000,J1,63.22793803519911
+deep-sea-treasure-v0,Chebyshev,0,700000,J2,-22.795915230916062
+deep-sea-treasure-v0,Chebyshev,0,750000,J1,60.81859480471792
+deep-sea-treasure-v0,Chebyshev,0,750000,J2,-24.604782572570624
+deep-sea-treasure-v0,Chebyshev,0,800000,J1,61.91985998497275
+deep-sea-treasure-v0,Chebyshev,0,800000,J2,-23.507451051623075
+deep-sea-treasure-v0,Chebyshev,0,850000,J1,61.54374243190007
+deep-sea-treasure-v0,Chebyshev,0,850000,J2,-25.66378864398516
+deep-sea-treasure-v0,Chebyshev,0,900000,J1,65.44840445614302
+deep-sea-treasure-v0,Chebyshev,0,900000,J2,-19.915825669753826
+deep-sea-treasure-v0,Chebyshev,0,950000,J1,67.58748142387707
+deep-sea-treasure-v0,Chebyshev,0,950000,J2,-24.425640175704302
+deep-sea-treasure-v0,Chebyshev,0,1000000,J1,65.09708050254112
+deep-sea-treasure-v0,Chebyshev,0,1000000,J2,-22.011936303358937
+deep-sea-treasure-v0,Chebyshev,1,0,J1,7.258633426061701
+deep-sea-treasure-v0,Chebyshev,1,0,J2,-62.37412856375639
+deep-sea-treasure-v0,Chebyshev,1,50000,J1,13.474581128921503
+deep-sea-treasure-v0,Chebyshev,1,50000,J2,-57.57483759965835
+deep-sea-treasure-v0,Chebyshev,1,100000,J1,14.489092971426013
+deep-sea-treasure-v0,Chebyshev,1,100000,J2,-52.1006607093276
+deep-sea-treasure-v0,Chebyshev,1,150000,J1,23.26489969806969
+deep-sea-treasure-v0,Chebyshev,1,150000,J2,-49.14295112052893
+deep-sea-treasure-v0,Chebyshev,1,200000,J1,38.23752704240671
+deep-sea-treasure-v0,Chebyshev,1,200000,J2,-42.82239503986919
+deep-sea-treasure-v0,Chebyshev,1,250000,J1,40.9024243401599
+deep-sea-treasure-v0,Chebyshev,1,250000,J2,-41.607437023008444
+deep-sea-treasure-v0,Chebyshev,1,300000,J1,41.365518734878144
+deep-sea-treasure-v0,Chebyshev,1,300000,J2,-37.25382157063798
+deep-sea-treasure-v0,Chebyshev,1,350000,J1,41.183462996045485
+deep-sea-treasure-v0,Chebyshev,1,350000,J2,-40.84229377497791
+deep-sea-treasure-v0,Chebyshev,1,400000,J1,49.60530330289814
+deep-sea-treasure-v0,Chebyshev,1,400000,J2,-37.80710502379932
+deep-sea-treasure-v0,Chebyshev,1,450000,J1,48.16978636542969
+deep-sea-treasure-v0,Chebyshev,1,450000,J2,-37.84493396687085
+deep-sea-treasure-v0,Chebyshev,1,500000,J1,56.662435587672654
+deep-sea-treasure-v0,Chebyshev,1,500000,J2,-33.72104138935158
+deep-sea-treasure-v0,Chebyshev,1,550000,J1,49.736623170934045
+deep-sea-treasure-v0,Chebyshev,1,550000,J2,-29.002604879729883
+deep-sea-treasure-v0,Chebyshev,1,600000,J1,56.279476924560775
+deep-sea-treasure-v0,Chebyshev,1,600000,J2,-33.52401775235471
+deep-sea-treasure-v0,Chebyshev,1,650000,J1,54.88821731525453
+deep-sea-treasure-v0,Chebyshev,1,650000,J2,-32.68459497454097
+deep-sea-treasure-v0,Chebyshev,1,700000,J1,59.72426490886977
+deep-sea-treasure-v0,Chebyshev,1,700000,J2,-30.94910610572471
+deep-sea-treasure-v0,Chebyshev,1,750000,J1,52.55877032106236
+deep-sea-treasure-v0,Chebyshev,1,750000,J2,-28.056436318875974
+deep-sea-treasure-v0,Chebyshev,1,800000,J1,53.33901671617026
+deep-sea-treasure-v0,Chebyshev,1,800000,J2,-31.428457385040065
+deep-sea-treasure-v0,Chebyshev,1,850000,J1,56.617462056928105
+deep-sea-treasure-v0,Chebyshev,1,850000,J2,-30.35495304346718
+deep-sea-treasure-v0,Chebyshev,1,900000,J1,60.31639453541754
+deep-sea-treasure-v0,Chebyshev,1,900000,J2,-26.267995492328787
+deep-sea-treasure-v0,Chebyshev,1,950000,J1,61.44728745946838
+deep-sea-treasure-v0,Chebyshev,1,950000,J2,-30.04711353396703
+deep-sea-treasure-v0,Chebyshev,1,1000000,J1,56.45213154504532
+deep-sea-treasure-v0,Chebyshev,1,1000000,J2,-29.945479297638084
+deep-sea-treasure-v0,Chebyshev,2,0,J1,2.368451446699253
+deep-sea-treasure-v0,Chebyshev,2,0,J2,-60.5661051168137
+deep-sea-treasure-v0,Chebyshev,2,50000,J1,14.31867091360347
+deep-sea-treasure-v0,Chebyshev,2,50000,J2,-53.61798287299617
+deep-sea-treasure-v0,Chebyshev,2,100000,J1,21.287971727060867
+deep-sea-treasure-v0,Chebyshev,2,100000,J2,-50.21775864719138
+deep-sea-treasure-v0,Chebyshev,2,150000,J1,25.381441232423168
+deep-sea-treasure-v0,Chebyshev,2,150000,J2,-49.97061590618251
+deep-sea-treasure-v0,Chebyshev,2,200000,J1,28.883436022077806
+deep-sea-treasure-v0,Chebyshev,2,200000,J2,-44.94476947547293
+deep-sea-treasure-v0,Chebyshev,2,250000,J1,42.1969010289162
+deep-sea-treasure-v0,Chebyshev,2,250000,J2,-41.221726677115974
+deep-sea-treasure-v0,Chebyshev,2,300000,J1,38.42296988895193
+deep-sea-treasure-v0,Chebyshev,2,300000,J2,-35.73902482622295
+deep-sea-treasure-v0,Chebyshev,2,350000,J1,46.39532686927588
+deep-sea-treasure-v0,Chebyshev,2,350000,J2,-36.20446611919088
+deep-sea-treasure-v0,Chebyshev,2,400000,J1,46.36995410508195
+deep-sea-treasure-v0,Chebyshev,2,400000,J2,-37.46934096362174
+deep-sea-treasure-v0,Chebyshev,2,450000,J1,50.82362887215715
+deep-sea-treasure-v0,Chebyshev,2,450000,J2,-31.304669949406073
+deep-sea-treasure-v0,Chebyshev,2,500000,J1,48.656630386046714
+deep-sea-treasure-v0,Chebyshev,2,500000,J2,-34.1938231603006
+deep-sea-treasure-v0,Chebyshev,2,550000,J1,52.32722052133512
+deep-sea-treasure-v0,Chebyshev,2,550000,J2,-30.97783002627021
+deep-sea-treasure-v0,Chebyshev,2,600000,J1,53.94417006533188
+deep-sea-treasure-v0,Chebyshev,2,600000,J2,-30.054227261456894
+deep-sea-treasure-v0,Chebyshev,2,650000,J1,51.72596362067035
+deep-sea-treasure-v0,Chebyshev,2,650000,J2,-33.125753359084285
+deep-sea-treasure-v0,Chebyshev,2,700000,J1,59.410945494765016
+deep-sea-treasure-v0,Chebyshev,2,700000,J2,-34.21034551122528
+deep-sea-treasure-v0,Chebyshev,2,750000,J1,57.39142461008683
+deep-sea-treasure-v0,Chebyshev,2,750000,J2,-28.346655256446162
+deep-sea-treasure-v0,Chebyshev,2,800000,J1,59.56857713732913
+deep-sea-treasure-v0,Chebyshev,2,800000,J2,-33.3617994983458
+deep-sea-treasure-v0,Chebyshev,2,850000,J1,59.80624119159058
+deep-sea-treasure-v0,Chebyshev,2,850000,J2,-29.060639682643256
+deep-sea-treasure-v0,Chebyshev,2,900000,J1,57.647424720096986
+deep-sea-treasure-v0,Chebyshev,2,900000,J2,-29.92577895894578
+deep-sea-treasure-v0,Chebyshev,2,950000,J1,59.055452690979166
+deep-sea-treasure-v0,Chebyshev,2,950000,J2,-30.560787883805396
+deep-sea-treasure-v0,Chebyshev,2,1000000,J1,56.62450818456988
+deep-sea-treasure-v0,Chebyshev,2,1000000,J2,-28.97200775182093
+deep-sea-treasure-v0,Chebyshev,3,0,J1,3.599763515754399
+deep-sea-treasure-v0,Chebyshev,3,0,J2,-56.24261035748918
+deep-sea-treasure-v0,Chebyshev,3,50000,J1,15.048548028241296
+deep-sea-treasure-v0,Chebyshev,3,50000,J2,-54.23151468338748
+deep-sea-treasure-v0,Chebyshev,3,100000,J1,23.322576725134873
+deep-sea-treasure-v0,Chebyshev,3,100000,J2,-48.793996765374786
+deep-sea-treasure-v0,Chebyshev,3,150000,J1,25.53428659972261
+deep-sea-treasure-v0,Chebyshev,3,150000,J2,-48.019015359276494
+deep-sea-treasure-v0,Chebyshev,3,200000,J1,29.396308248973273
+deep-sea-treasure-v0,Chebyshev,3,200000,J2,-42.58856926097726
+deep-sea-treasure-v0,Chebyshev,3,250000,J1,37.72909622491537
+deep-sea-treasure-v0,Chebyshev,3,250000,J2,-41.56583685801469
+deep-sea-treasure-v0,Chebyshev,3,300000,J1,39.097966603411905
+deep-sea-treasure-v0,Chebyshev,3,300000,J2,-37.8630375001326
+deep-sea-treasure-v0,Chebyshev,3,350000,J1,42.785120274138364
+deep-sea-treasure-v0,Chebyshev,3,350000,J2,-37.32576267444202
+deep-sea-treasure-v0,Chebyshev,3,400000,J1,42.60782183088593
+deep-sea-treasure-v0,Chebyshev,3,400000,J2,-34.65943442354844
+deep-sea-treasure-v0,Chebyshev,3,450000,J1,52.45507495317755
+deep-sea-treasure-v0,Chebyshev,3,450000,J2,-31.353598446486853
+deep-sea-treasure-v0,Chebyshev,3,500000,J1,50.47151199106187
+deep-sea-treasure-v0,Chebyshev,3,500000,J2,-34.73367496660031
+deep-sea-treasure-v0,Chebyshev,3,550000,J1,54.92969067144305
+deep-sea-treasure-v0,Chebyshev,3,550000,J2,-27.900853797001385
+deep-sea-treasure-v0,Chebyshev,3,600000,J1,52.529391390410964
+deep-sea-treasure-v0,Chebyshev,3,600000,J2,-28.145802456993806
+deep-sea-treasure-v0,Chebyshev,3,650000,J1,51.072285330242785
+deep-sea-treasure-v0,Chebyshev,3,650000,J2,-29.580822362077903
+deep-sea-treasure-v0,Chebyshev,3,700000,J1,54.756942474804006
+deep-sea-treasure-v0,Chebyshev,3,700000,J2,-27.944646872606725
+deep-sea-treasure-v0,Chebyshev,3,750000,J1,54.95656829316865
+deep-sea-treasure-v0,Chebyshev,3,750000,J2,-30.939117181363496
+deep-sea-treasure-v0,Chebyshev,3,800000,J1,57.290917017287285
+deep-sea-treasure-v0,Chebyshev,3,800000,J2,-24.304891339381008
+deep-sea-treasure-v0,Chebyshev,3,850000,J1,52.42138156559888
+deep-sea-treasure-v0,Chebyshev,3,850000,J2,-25.615186726975104
+deep-sea-treasure-v0,Chebyshev,3,900000,J1,56.48367189648372
+deep-sea-treasure-v0,Chebyshev,3,900000,J2,-22.020118934360116
+deep-sea-treasure-v0,Chebyshev,3,950000,J1,57.73922845529973
+deep-sea-treasure-v0,Chebyshev,3,950000,J2,-25.457744150704738
+deep-sea-treasure-v0,Chebyshev,3,1000000,J1,64.24433561253493
+deep-sea-treasure-v0,Chebyshev,3,1000000,J2,-23.866388099237067
+deep-sea-treasure-v0,Chebyshev,4,0,J1,3.6865550958323308
+deep-sea-treasure-v0,Chebyshev,4,0,J2,-59.25513769871615
+deep-sea-treasure-v0,Chebyshev,4,50000,J1,9.67820762940553
+deep-sea-treasure-v0,Chebyshev,4,50000,J2,-56.42655340611134
+deep-sea-treasure-v0,Chebyshev,4,100000,J1,24.00966097333365
+deep-sea-treasure-v0,Chebyshev,4,100000,J2,-48.87388472007635
+deep-sea-treasure-v0,Chebyshev,4,150000,J1,26.797755224958603
+deep-sea-treasure-v0,Chebyshev,4,150000,J2,-46.260356378188895
+deep-sea-treasure-v0,Chebyshev,4,200000,J1,37.9459475270991
+deep-sea-treasure-v0,Chebyshev,4,200000,J2,-39.138783747132244
+deep-sea-treasure-v0,Chebyshev,4,250000,J1,36.556817324497416
+deep-sea-treasure-v0,Chebyshev,4,250000,J2,-39.62783475819635
+deep-sea-treasure-v0,Chebyshev,4,300000,J1,46.95198574603419
+deep-sea-treasure-v0,Chebyshev,4,300000,J2,-37.596783647428076
+deep-sea-treasure-v0,Chebyshev,4,350000,J1,42.81548630403817
+deep-sea-treasure-v0,Chebyshev,4,350000,J2,-30.810706370145617
+deep-sea-treasure-v0,Chebyshev,4,400000,J1,48.3481896830651
+deep-sea-treasure-v0,Chebyshev,4,400000,J2,-30.91844955336861
+deep-sea-treasure-v0,Chebyshev,4,450000,J1,51.585010508714674
+deep-sea-treasure-v0,Chebyshev,4,450000,J2,-28.99225778474154
+deep-sea-treasure-v0,Chebyshev,4,500000,J1,51.141592788819885
+deep-sea-treasure-v0,Chebyshev,4,500000,J2,-25.663839827204576
+deep-sea-treasure-v0,Chebyshev,4,550000,J1,52.283338315784704
+deep-sea-treasure-v0,Chebyshev,4,550000,J2,-26.50653613770727
+deep-sea-treasure-v0,Chebyshev,4,600000,J1,53.67501558605154
+deep-sea-treasure-v0,Chebyshev,4,600000,J2,-27.829747037715094
+deep-sea-treasure-v0,Chebyshev,4,650000,J1,51.970204783247446
+deep-sea-treasure-v0,Chebyshev,4,650000,J2,-28.868300571728216
+deep-sea-treasure-v0,Chebyshev,4,700000,J1,55.528536367300205
+deep-sea-treasure-v0,Chebyshev,4,700000,J2,-24.731511817147954
+deep-sea-treasure-v0,Chebyshev,4,750000,J1,54.656454984794934
+deep-sea-treasure-v0,Chebyshev,4,750000,J2,-27.212095596612528
+deep-sea-treasure-v0,Chebyshev,4,800000,J1,58.63512780155895
+deep-sea-treasure-v0,Chebyshev,4,800000,J2,-23.66013061946437
+deep-sea-treasure-v0,Chebyshev,4,850000,J1,59.22930263149225
+deep-sea-treasure-v0,Chebyshev,4,850000,J2,-26.778619076220053
+deep-sea-treasure-v0,Chebyshev,4,900000,J1,57.7580762698674
+deep-sea-treasure-v0,Chebyshev,4,900000,J2,-22.496245700001513
+deep-sea-treasure-v0,Chebyshev,4,950000,J1,54.84654994781217
+deep-sea-treasure-v0,Chebyshev,4,950000,J2,-24.358434930650763
+deep-sea-treasure-v0,Chebyshev,4,1000000,J1,56.007630410278075
+deep-sea-treasure-v0,Chebyshev,4,1000000,J2,-25.840608396565166
+deep-sea-treasure-v0,Chebyshev,5,0,J1,3.949306299109206
+deep-sea-treasure-v0,Chebyshev,5,0,J2,-59.606900615772574
+deep-sea-treasure-v0,Chebyshev,5,50000,J1,11.759234212825582
+deep-sea-treasure-v0,Chebyshev,5,50000,J2,-52.5195924237498
+deep-sea-treasure-v0,Chebyshev,5,100000,J1,19.958967903002776
+deep-sea-treasure-v0,Chebyshev,5,100000,J2,-48.20527543436693
+deep-sea-treasure-v0,Chebyshev,5,150000,J1,27.621517165401126
+deep-sea-treasure-v0,Chebyshev,5,150000,J2,-46.42829582701174
+deep-sea-treasure-v0,Chebyshev,5,200000,J1,39.44423116144195
+deep-sea-treasure-v0,Chebyshev,5,200000,J2,-45.33987411256258
+deep-sea-treasure-v0,Chebyshev,5,250000,J1,42.54400527729542
+deep-sea-treasure-v0,Chebyshev,5,250000,J2,-40.35445469018013
+deep-sea-treasure-v0,Chebyshev,5,300000,J1,41.88334462005365
+deep-sea-treasure-v0,Chebyshev,5,300000,J2,-36.99993160111062
+deep-sea-treasure-v0,Chebyshev,5,350000,J1,49.49173874793729
+deep-sea-treasure-v0,Chebyshev,5,350000,J2,-36.15497567080459
+deep-sea-treasure-v0,Chebyshev,5,400000,J1,52.26276725043138
+deep-sea-treasure-v0,Chebyshev,5,400000,J2,-31.479738263677174
+deep-sea-treasure-v0,Chebyshev,5,450000,J1,52.668388250691436
+deep-sea-treasure-v0,Chebyshev,5,450000,J2,-28.98793461870301
+deep-sea-treasure-v0,Chebyshev,5,500000,J1,64.06254813333368
+deep-sea-treasure-v0,Chebyshev,5,500000,J2,-31.134163930241517
+deep-sea-treasure-v0,Chebyshev,5,550000,J1,54.830609918265495
+deep-sea-treasure-v0,Chebyshev,5,550000,J2,-26.647716037677235
+deep-sea-treasure-v0,Chebyshev,5,600000,J1,56.07123940265192
+deep-sea-treasure-v0,Chebyshev,5,600000,J2,-29.01281619883845
+deep-sea-treasure-v0,Chebyshev,5,650000,J1,61.974874793034374
+deep-sea-treasure-v0,Chebyshev,5,650000,J2,-30.706944434167106
+deep-sea-treasure-v0,Chebyshev,5,700000,J1,60.84799969363311
+deep-sea-treasure-v0,Chebyshev,5,700000,J2,-25.885448965525622
+deep-sea-treasure-v0,Chebyshev,5,750000,J1,64.94355284885695
+deep-sea-treasure-v0,Chebyshev,5,750000,J2,-27.803295605312158
+deep-sea-treasure-v0,Chebyshev,5,800000,J1,61.77215521492099
+deep-sea-treasure-v0,Chebyshev,5,800000,J2,-26.192819243192403
+deep-sea-treasure-v0,Chebyshev,5,850000,J1,62.95787398003043
+deep-sea-treasure-v0,Chebyshev,5,850000,J2,-27.770117476823366
+deep-sea-treasure-v0,Chebyshev,5,900000,J1,66.11663140759211
+deep-sea-treasure-v0,Chebyshev,5,900000,J2,-25.008957819988687
+deep-sea-treasure-v0,Chebyshev,5,950000,J1,66.50585209716257
+deep-sea-treasure-v0,Chebyshev,5,950000,J2,-26.47541021367573
+deep-sea-treasure-v0,Chebyshev,5,1000000,J1,71.13632244822281
+deep-sea-treasure-v0,Chebyshev,5,1000000,J2,-21.91758737010181
+deep-sea-treasure-v0,Chebyshev,6,0,J1,-2.942646165506704
+deep-sea-treasure-v0,Chebyshev,6,0,J2,-57.74885620799497
+deep-sea-treasure-v0,Chebyshev,6,50000,J1,9.944537094259479
+deep-sea-treasure-v0,Chebyshev,6,50000,J2,-51.67792998617461
+deep-sea-treasure-v0,Chebyshev,6,100000,J1,24.61490120303901
+deep-sea-treasure-v0,Chebyshev,6,100000,J2,-51.56133161571323
+deep-sea-treasure-v0,Chebyshev,6,150000,J1,29.971501420788005
+deep-sea-treasure-v0,Chebyshev,6,150000,J2,-47.656187999620016
+deep-sea-treasure-v0,Chebyshev,6,200000,J1,36.10498432574264
+deep-sea-treasure-v0,Chebyshev,6,200000,J2,-44.443227748273515
+deep-sea-treasure-v0,Chebyshev,6,250000,J1,36.85863542130588
+deep-sea-treasure-v0,Chebyshev,6,250000,J2,-41.33818270160794
+deep-sea-treasure-v0,Chebyshev,6,300000,J1,40.51208261027992
+deep-sea-treasure-v0,Chebyshev,6,300000,J2,-34.745719707739376
+deep-sea-treasure-v0,Chebyshev,6,350000,J1,46.94759266683489
+deep-sea-treasure-v0,Chebyshev,6,350000,J2,-36.53617666000781
+deep-sea-treasure-v0,Chebyshev,6,400000,J1,47.86764212566167
+deep-sea-treasure-v0,Chebyshev,6,400000,J2,-36.81547526961629
+deep-sea-treasure-v0,Chebyshev,6,450000,J1,50.35549095187612
+deep-sea-treasure-v0,Chebyshev,6,450000,J2,-30.3048204293763
+deep-sea-treasure-v0,Chebyshev,6,500000,J1,54.345834310345644
+deep-sea-treasure-v0,Chebyshev,6,500000,J2,-29.48915597492821
+deep-sea-treasure-v0,Chebyshev,6,550000,J1,56.35858298681985
+deep-sea-treasure-v0,Chebyshev,6,550000,J2,-31.24499807327505
+deep-sea-treasure-v0,Chebyshev,6,600000,J1,58.83123447168836
+deep-sea-treasure-v0,Chebyshev,6,600000,J2,-31.505582244548677
+deep-sea-treasure-v0,Chebyshev,6,650000,J1,57.39905051448196
+deep-sea-treasure-v0,Chebyshev,6,650000,J2,-33.50195086154524
+deep-sea-treasure-v0,Chebyshev,6,700000,J1,59.402160768748054
+deep-sea-treasure-v0,Chebyshev,6,700000,J2,-29.50452412258008
+deep-sea-treasure-v0,Chebyshev,6,750000,J1,67.26827013703186
+deep-sea-treasure-v0,Chebyshev,6,750000,J2,-30.30861129366663
+deep-sea-treasure-v0,Chebyshev,6,800000,J1,58.768353971240764
+deep-sea-treasure-v0,Chebyshev,6,800000,J2,-24.25562081499099
+deep-sea-treasure-v0,Chebyshev,6,850000,J1,59.29199942943419
+deep-sea-treasure-v0,Chebyshev,6,850000,J2,-28.474107716910705
+deep-sea-treasure-v0,Chebyshev,6,900000,J1,57.81172200537823
+deep-sea-treasure-v0,Chebyshev,6,900000,J2,-28.586596842289566
+deep-sea-treasure-v0,Chebyshev,6,950000,J1,66.25402007924805
+deep-sea-treasure-v0,Chebyshev,6,950000,J2,-28.513294650338498
+deep-sea-treasure-v0,Chebyshev,6,1000000,J1,66.17528450396658
+deep-sea-treasure-v0,Chebyshev,6,1000000,J2,-29.175530576056836
+deep-sea-treasure-v0,Chebyshev,7,0,J1,-1.1593435429322474
+deep-sea-treasure-v0,Chebyshev,7,0,J2,-59.32205762129262
+deep-sea-treasure-v0,Chebyshev,7,50000,J1,12.929567758367767
+deep-sea-treasure-v0,Chebyshev,7,50000,J2,-55.91672481236631
+deep-sea-treasure-v0,Chebyshev,7,100000,J1,22.645306790775944
+deep-sea-treasure-v0,Chebyshev,7,100000,J2,-47.590832155182596
+deep-sea-treasure-v0,Chebyshev,7,150000,J1,23.518261457669666
+deep-sea-treasure-v0,Chebyshev,7,150000,J2,-46.53205349521127
+deep-sea-treasure-v0,Chebyshev,7,200000,J1,33.0676092722258
+deep-sea-treasure-v0,Chebyshev,7,200000,J2,-41.756811003790325
+deep-sea-treasure-v0,Chebyshev,7,250000,J1,34.23293420807373
+deep-sea-treasure-v0,Chebyshev,7,250000,J2,-37.671446142412826
+deep-sea-treasure-v0,Chebyshev,7,300000,J1,44.00873964474876
+deep-sea-treasure-v0,Chebyshev,7,300000,J2,-33.94484665304018
+deep-sea-treasure-v0,Chebyshev,7,350000,J1,44.03035090952146
+deep-sea-treasure-v0,Chebyshev,7,350000,J2,-33.02757724031813
+deep-sea-treasure-v0,Chebyshev,7,400000,J1,47.871448803858755
+deep-sea-treasure-v0,Chebyshev,7,400000,J2,-30.552639540222778
+deep-sea-treasure-v0,Chebyshev,7,450000,J1,54.947615978917895
+deep-sea-treasure-v0,Chebyshev,7,450000,J2,-30.28776029318304
+deep-sea-treasure-v0,Chebyshev,7,500000,J1,51.20825026816702
+deep-sea-treasure-v0,Chebyshev,7,500000,J2,-25.658058564893068
+deep-sea-treasure-v0,Chebyshev,7,550000,J1,52.05939553025349
+deep-sea-treasure-v0,Chebyshev,7,550000,J2,-29.06216183749659
+deep-sea-treasure-v0,Chebyshev,7,600000,J1,52.77058863111139
+deep-sea-treasure-v0,Chebyshev,7,600000,J2,-23.30537906540746
+deep-sea-treasure-v0,Chebyshev,7,650000,J1,60.67678928642342
+deep-sea-treasure-v0,Chebyshev,7,650000,J2,-22.39671721325352
+deep-sea-treasure-v0,Chebyshev,7,700000,J1,60.27215702530402
+deep-sea-treasure-v0,Chebyshev,7,700000,J2,-25.997854275224103
+deep-sea-treasure-v0,Chebyshev,7,750000,J1,56.29429017260979
+deep-sea-treasure-v0,Chebyshev,7,750000,J2,-23.578792774632635
+deep-sea-treasure-v0,Chebyshev,7,800000,J1,57.11552752237498
+deep-sea-treasure-v0,Chebyshev,7,800000,J2,-23.50415872305558
+deep-sea-treasure-v0,Chebyshev,7,850000,J1,57.26999817914919
+deep-sea-treasure-v0,Chebyshev,7,850000,J2,-25.31641379139397
+deep-sea-treasure-v0,Chebyshev,7,900000,J1,65.75840330505686
+deep-sea-treasure-v0,Chebyshev,7,900000,J2,-22.25932421266627
+deep-sea-treasure-v0,Chebyshev,7,950000,J1,61.30659018506078
+deep-sea-treasure-v0,Chebyshev,7,950000,J2,-23.045617201189575
+deep-sea-treasure-v0,Chebyshev,7,1000000,J1,61.92905046672125
+deep-sea-treasure-v0,Chebyshev,7,1000000,J2,-21.054352556922694
