@@ -31,3 +31,10 @@ logs/
 
 # AI working log (kept local, not published)
 AI_LOG.md
+
+# LaTeX paper draft (kept local; the paper lives in Overleaf)
+paper/
+
+# Experiment outputs (regenerable; kept local). Matches at any depth, incl. noconflict/.
+results/
+figures/

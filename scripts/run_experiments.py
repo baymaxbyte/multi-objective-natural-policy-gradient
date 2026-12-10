@@ -33,7 +33,8 @@ from analysis.metrics import nondominated_mask
 def default_cfg(total_steps, eval_interval, n_eval):
     return dict(total_steps=total_steps, eval_interval=eval_interval, n_eval=n_eval,
                 batch_steps=2000, lr=0.3, v_lr=0.1, ent_coef=0.1,
-                ent_anneal_frac=0.7, gamma=0.99, max_ep_len=200, stat_ema=0.1)
+                ent_anneal_frac=0.7, gamma=0.99, max_ep_len=200, stat_ema=0.1,
+                standardize_adv=True)
 
 
 def run_one(env_id, method, factory, seed, cfg):
@@ -60,10 +61,22 @@ def main():
     ap.add_argument("--sweep-weights", type=int, default=9)
     ap.add_argument("--sweep-seeds", type=int, default=5)
     ap.add_argument("--outdir", default="results/dst")
+    ap.add_argument("--raw-adv", action="store_true",
+                    help="use raw (unstandardized) advantages for K (paper-faithful)")
+    ap.add_argument("--greedy-eval", action="store_true",
+                    help="evaluate the greedy (deterministic) policy (achievable points)")
+    ap.add_argument("--ent-coef", type=float, default=0.1,
+                    help="entropy regularization coefficient (exploration)")
+    ap.add_argument("--ent-anneal", type=float, default=0.7,
+                    help="fraction of training over which entropy anneals to 0")
     args = ap.parse_args()
 
     os.makedirs(args.outdir, exist_ok=True)
     cfg = default_cfg(args.total_steps, args.eval_interval, args.n_eval)
+    cfg["standardize_adv"] = not args.raw_adv
+    cfg["eval_greedy"] = args.greedy_eval
+    cfg["ent_coef"] = args.ent_coef
+    cfg["ent_anneal_frac"] = args.ent_anneal
     methods = {
         "Sum":     lambda k: Sum(),
         "Max-min": lambda k: MaxMin(),

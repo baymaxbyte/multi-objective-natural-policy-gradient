@@ -36,10 +36,15 @@ class Trainer:
         self.V = np.zeros((encoder.n_states, n_obj))
         self.ret_var = np.ones(n_obj)
         self.final_J = np.zeros(n_obj)
+        self._seeded = False
 
     def _rollout(self, greedy=False):
         env, enc, pi = self.env, self.enc, self.pi
-        obs, _ = env.reset()
+        if not self._seeded:                    # seed the env once per run (reproducible)
+            obs, _ = env.reset(seed=int(self.seed))
+            self._seeded = True
+        else:
+            obs, _ = env.reset()
         s = enc.index(obs)
         traj = []
         raw = np.zeros(self.k)
@@ -64,7 +69,8 @@ class Trainer:
         return out
 
     def _evaluate(self):
-        rets = [self._rollout(greedy=False)[1] for _ in range(self.cfg["n_eval"])]
+        greedy = self.cfg.get("eval_greedy", False)
+        rets = [self._rollout(greedy=greedy)[1] for _ in range(self.cfg["n_eval"])]
         return np.mean(rets, axis=0)
 
     def _record(self, step, J, rows):
@@ -98,7 +104,9 @@ class Trainer:
                 for s, a, g in self._rtg(traj):
                     self.V[s] += cfg["v_lr"] * (g - self.V[s])
                     all_G.append(g)
-                    adv = (g - self.V[s]) / (np.sqrt(self.ret_var) + 1e-8)
+                    adv = g - self.V[s]
+                    if cfg.get("standardize_adv", True):
+                        adv = adv / (np.sqrt(self.ret_var) + 1e-8)
                     samples.append((s, a, adv))
                     visited.add(s)
 
